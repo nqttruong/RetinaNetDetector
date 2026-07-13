@@ -1,0 +1,22 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated model outputs and visualizations
+output/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local configuration and editor files
+.env
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
